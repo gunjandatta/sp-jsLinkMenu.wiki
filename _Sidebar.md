@@ -6,5 +6,4 @@
     - [[Menu Class File|Step 6]]
     - [[Styles File|Step 7]]
     - [[Main Source File|Step 8]]
-- [[Build Solution|Step 9]]
-- [[Demo|Step 10]]
+- [[Demo|Step 9]]
