@@ -21,10 +21,10 @@ Access your SharePoint site and upload the ```dist/sp-jslinkMenu.js``` file to t
 Ensure you are view a "Classic Page". There is a link in the bottom left which will allow you to view the page in classic mode. Press (F-12 or Ctrl+Shift+I) to access the developer tools. Type in the following to load the library, to make the ```JSLinkMenu``` global variable available.
 
 ```js
-var s = document.createElement("script"); s.src = "/sites/demo/siteassets/sp-jslinkMenu.js"; document.head.appendChild(s);
+var s = document.createElement("script"); s.src = "/sites/demo/siteassets/jslink-menu.js"; document.head.appendChild(s);
 ```
 
-#### Create the Document Set
+#### Create the Demo JSLink List
 
 ```js
 JSLinkMenu.Configuration.install()
@@ -38,6 +38,27 @@ Make sure you are viewing the "Classic Page". There is a link in the bottom left
 
 #### Access the List
 
+Access the "JSLink Demo" list and add some dummy data to it. Make sure you view the page in "Classic" mode.
+
+![Demo List](https://github.com/gunjandatta/sp-jsLinkMenu/blob/master/images/demo-list.png)
+
+#### Additional Options Menu
+
+Click on the "Addition Options" link to display the menu.
+
+![Demo List](https://github.com/gunjandatta/sp-jsLinkMenu/blob/master/images/demo-menu.png)
+
+#### Option 1
+
+Select some list items and select "Option 1" from the menu.
+
+![Demo List](https://github.com/gunjandatta/sp-jsLinkMenu/blob/master/images/demo-option-1.png)
+
+#### Option 2
+
+Select some list items and select "Option 2" from the menu.
+
+![Demo List](https://github.com/gunjandatta/sp-jsLinkMenu/blob/master/images/demo-option-2.png)
 
 #### Uninstall Solution
 
