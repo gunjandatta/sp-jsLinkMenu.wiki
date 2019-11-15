@@ -12,7 +12,7 @@
           * Gets the header element and adds the custom link to it
           * Calls the Menu class to display a menu dropdown list when clicking on it
 
-### [ds.ts](https://raw.githubusercontent.com/gunjandatta/sp-jsLinkMenu/master/src/jslink.ts)
+### [jslink.ts](https://raw.githubusercontent.com/gunjandatta/sp-jsLinkMenu/master/src/jslink.ts)
 
 ```ts
 import { Helper } from "gd-sprest-bs";
