@@ -6,21 +6,30 @@ Now that we have created and configured the project, it's time for the fun stuff
 
 ## Source Code
 
-- [[src/menu.ts|Step 4]] - The "Menu" component.
-- [[src/styles.scss|Step 5]] - Custom styling for the menu.
-- [[src/cfg.ts|Step 6]] - The configuration file for the project assets.
-- [[src/index.ts|Step 7]] - The main source file for the project.
-
-### Menu Component
-
-Generates the ribbon button link, and displays a menu when clicking on it.
+- [[Configuration File|Step 4]]
+- [[JSLink File|Step 5]]
+- [[Menu Class File|Step 6]]
+- [[Styles File|Step 7]]
+- [[Main Source File|Step 8]]
 
 ### Configuration File
 
-Adds/Removes a custom action from the SharePoint web.
+Creates a list and configures the default "All Items" view to reference the jslink script.
+
+### JSLink File
+
+Registers the JSLink script to customize the view's header and footer templates.
+
+### Menu File
+
+Creates the bootstrap popover component, display a custom menu.
+
+### Styles
+
+Custom styling for the bootstrap menu.
 
 ### Main Source
 
-Creates a global variable.
+Registers the JSLink script and creates the global variable for configuring the solution.
 
 ### [[Next Step|Step 4]]
