@@ -2,6 +2,9 @@
 
 ## Custom CSS Styling
 
+* JSLink Menu
+     * Display a pointer when hovering over the link
+     * Required css to display the dropdown menu
 
 ### [styles.css](https://raw.githubusercontent.com/gunjandatta/sp-docset/master/src/styles.css)
 
