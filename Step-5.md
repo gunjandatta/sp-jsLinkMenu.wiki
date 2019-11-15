@@ -4,90 +4,48 @@
 
 ### Code Overview
 
-* Methods
-     * getItemId()
-          * Gets the "ID" query string value
-          * If the ID is not found, the "RootFolder" url can be used to get the item id information
-          * This occurs when the document set item contains sub-folders
-     * getItemInfo()
-          * Loads the item list form information for the document set
-          * We will specify the default Title and DocumentSetDescription fields to display in the list form
+* Register JSLink
+     * Custom Header
+          * Renders the default header, but wraps it in a div element so we can retrieve it
+          * The header is where we will append our custom link to
+     * Custom Footer
+          * Gets the header element and adds the custom link to it
+          * Calls the Menu class to display a menu dropdown list when clicking on it
 
-### [ds.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/docset/ds.ts)
+### [ds.ts](https://raw.githubusercontent.com/gunjandatta/sp-jsLinkMenu/master/src/jslink.ts)
 
 ```ts
-import { Helper, ContextInfo, Web } from "gd-sprest-bs";
+import { Helper } from "gd-sprest-bs";
+import { Menu } from "./menu";
+
+declare var RenderHeaderTemplate, RenderFooterTemplate;
 
 /**
- * Data Source
+ * JSLink
  */
-export const DataSource = {
-    /**
-     * Gets the item id from the query string value "ID"
-     */
-    getItemId: (): PromiseLike<number> => {
-        // Return a promise
-        return new Promise((resolve, reject) => {
-            let folderUrl = null;
+export const JSLink = () => {
+    // Create the JSLink
+    Helper.JSLink.register({
+        Templates: {
+            Header: ctx => {
+                // Render the default header
+                return "<div id='jslink-header'>" + RenderHeaderTemplate(ctx) + "</div>";
+            },
+            Footer: ctx => {
+                // See if the menu doesn't exists
+                if (!Menu.Exists()) {
+                    // Create the menu link
+                    let elMenu = Menu.CreateLink(document.querySelector("#jslink-header"));
 
-            // Get the item id from the querystring
-            let qs = document.location.search.split('?');
-            qs = qs.length > 0 ? qs[1].split('&') : [];
-            for (let i = 0; i < qs.length; i++) {
-                let qsItem = qs[i].split('=');
-                let key = qsItem[0];
-                let value = qsItem[1];
-
-                // See if this is the "id" key
-                if (key == "ID") {
-                    // Resolve the promise
-                    resolve(parseInt(value));
-                    return;
+                    // Create the menu
+                    new Menu(elMenu, ctx);
                 }
-                // Else, see if this is the root folder url
-                else if (key == "RootFolder") {
-                    // Decode the folder url
-                    folderUrl = decodeURIComponent(value);
 
-                    // Get the root folder of the document set
-                    let rootFolder = folderUrl.replace(ContextInfo.listUrl + "/", "").split('/')[0];
-
-                    // Set the root folder url
-                    folderUrl = [ContextInfo.listUrl, rootFolder].join('/');
-                }
+                // Render the default footer
+                return RenderFooterTemplate(ctx);
             }
-
-            // See if the folder url exists
-            if (folderUrl) {
-                // Get the folder's associate list item
-                Web().getFolderByServerRelativeUrl().ListItemAllFields().execute(item => {
-                    // Resolve the promise
-                    resolve(item.Id);
-                }, reject);
-            }
-
-            // Reject the promise
-            reject("Unable to find item information in querystring.");
-        });
-    },
-
-    /**
-     * Gets the item information
-     */
-    getItemInfo: (): PromiseLike<Helper.IListFormResult> => {
-        // Return a promise
-        return new Promise((resolve, reject) => {
-            // Get the item id
-            DataSource.getItemId().then(itemId => {
-                // Get the item information
-                Helper.ListForm.create({
-                    listName: ContextInfo.listTitle,
-                    itemId,
-                    fields: ["Title", "DocumentSetDescription"]
-                }).then(resolve, reject);
-            }, reject);
-        });
-    }
+        }
+    });
 }
 ```
 
