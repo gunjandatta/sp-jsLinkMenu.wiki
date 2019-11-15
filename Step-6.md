@@ -4,21 +4,18 @@
 
 ### Design
 
-* [Jumbotron](https://getbootstrap.com/docs/4.3/components/jumbotron/) - Displays information about the document set
-* [Button Group](https://getbootstrap.com/docs/4.3/components/button-group/) - The view and edit buttons displayed in a vertical menu
-* [Card Group](https://getbootstrap.com/docs/4.3/components/card-group/) - Displays the list item information and view/edit buttons in separate cards
+* [Popover](https://getbootstrap.com/docs/4.3/components/popovers/) - Displays a custom menu when clicking on the link element
 
 ### Code Overview
 
-* Render a Jumbotron
-* Ensure the page is not being edited, otherwise render the item information
-* Display a loading dialog, until we load the list item information
-* Load the item information from the data source
-* Render the card group
-     * Utilize the "onRender" event to render the list form and dashboard options
-     * Render the item information first, and then the dashboard options
-     * Render view and edit item buttons, using the default forms
-     * Display the forms in a modal dialog
+* Static Methods/Variables
+     * ELEMENT_ID - The id of the dropdown menu
+     * CreateLink - Method to create the element which we will add the menu link to
+     * Exists - Determines if the menu link element is already on the page
+* createMenu - Creates the menu dropdown to display when clicking on the menu link
+* createLink - Method to create the menu link element
+* getSelectedItems - Gets the currently selected items from the list view
+* render - Creates the "Popover" component
 
 ### [menu.ts](https://raw.githubusercontent.com/gunjandatta/sp-jsLinkMenu/master/src/menu.ts)
 
