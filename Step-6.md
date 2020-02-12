@@ -1,4 +1,4 @@
-### [[Previous Step|Step 5]]
+### [[Previous Step|Step 6]]
 
 ## Menu
 
@@ -203,4 +203,4 @@ export class Menu {
 }
 ```
 
-### [[Next Step|Step 7]]
+### [[Next Step|Step 8]]
