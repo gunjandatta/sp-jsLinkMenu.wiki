@@ -1,4 +1,4 @@
-### [[Previous Step|Step 6]]
+### [[Previous Step|Step 7]]
 
 ## Custom CSS Styling
 
@@ -20,4 +20,4 @@
 }
 ```
 
-### [[Next Step|Step 8]]
+### [[Next Step|Step 9]]
