@@ -9,9 +9,11 @@
   * We will export all command files, so it can be imported into a "Commands" component.
   * Each command will be a function that has the "selected items" as an array.
 * Command 1
-  * Displays the # of items selected
+     * Gets the selected list items from the view
+     * Displays an alert with the number of selected items
 * Command 2
-  * Displays the items selected in a modal dialog
+     * Gets the selected list items from the view
+     * Renders each selected list item "Title" property in a modal dialog
 
 ### [index.ts](https://raw.githubusercontent.com/gunjandatta/sp-jsLinkMenu/master/src/commands/index.ts)
 
