@@ -72,4 +72,4 @@ JSLinkMenu.Configuration.uninstall()
 
 ### [Upgrade to SPFx](https://github.com/gunjandatta/spfx-listMenu/wiki)
 
-The [SPFx list customizer] is the JSLink equivalent for customizing list views and fields. The next step in this code example is to create an SPFx solution to target modern pages.
+The [SPFx list customizer](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/extensions/get-started/building-simple-cmdset-with-dialog-api) is the JSLink equivalent for customizing list views and fields. The next step in this code example is to create an SPFx solution to target modern pages.
