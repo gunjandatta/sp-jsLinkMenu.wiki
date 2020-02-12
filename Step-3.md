@@ -8,9 +8,10 @@ Now that we have created and configured the project, it's time for the fun stuff
 
 - [[Configuration File|Step 4]]
 - [[JSLink File|Step 5]]
-- [[Menu Class File|Step 6]]
-- [[Styles File|Step 7]]
-- [[Main Source File|Step 8]]
+- [[Menu Commands|Step 6]]
+- [[Menu Class File|Step 7]]
+- [[Styles File|Step 8]]
+- [[Main Source File|Step 9]]
 
 ### Configuration File
 
@@ -19,6 +20,10 @@ Creates a list and configures the default "All Items" view to reference the jsli
 ### JSLink File
 
 Registers the JSLink script to customize the view's header and footer templates.
+
+### Menu Commands
+
+The menu commands will be stored in separate files. This will help w/ adding/updating/removing them.
 
 ### Menu File
 
