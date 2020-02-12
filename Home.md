@@ -1,6 +1,6 @@
 # Custom SharePoint 2013/Online Ribbon Menu
 
-This demo will give a step-by-step tutorial of creating a custom ribbon menu button.
+This demo will give a step-by-step tutorial of creating a custom ribbon menu button. An upgrade guide has been created to show how to apply the customization to a modern list/library using [SPFx](https://github.com/gunjandatta/spfx-listMenu/wiki).
 
 ## Required Tools
 
