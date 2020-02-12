@@ -10,11 +10,11 @@ Run ```npm link typescript``` to link this solution to the version of typescript
 
 #### Build the solution
 
-Run ```npm run build``` to create the ```dist/sp-jslinkMenu.js``` bundled JavaScript file.
+Run ```npm run build``` to create the ```dist/jslink-menu.js``` bundled JavaScript file.
 
 #### Upload SharePoint Assets
 
-Access your SharePoint site and upload the ```dist/sp-jslinkMenu.js``` file to the ```Site Assets``` library root folder.
+Access your SharePoint site and upload the ```dist/jslink-menu.js``` file to the ```Site Assets``` library root folder.
 
 #### Install the Solution
 
