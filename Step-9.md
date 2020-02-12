@@ -1,4 +1,4 @@
-### [[Previous Step|Step 7]]
+### [[Previous Step|Step 8]]
 
 ## Main Source File
 
@@ -20,4 +20,4 @@ JSLink();
 window["JSLinkMenu"] = { Configuration }
 ```
 
-### [[Next Step|Step 9]]
+### [[Next Step|Step 10]]
