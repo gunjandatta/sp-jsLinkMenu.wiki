@@ -17,16 +17,9 @@
 * getSelectedItems - Gets the currently selected items from the list view
 * render - Creates the "Popover" component
 
-#### Menu Options
+#### Menu Commands
 
-The dropdown menu will have two options to click on for this demo.
-
-* Option 1
-     * Gets the selected list items from the view
-     * Displays an alert with the number of selected items
-* Option 2
-     * Gets the selected list items from the view
-     * Renders each selected list item "Title" property in a modal dialog
+The dropdown menu will have two options to click on for this demo. The commands have been coded in the [[previous step|Step 6]]. This was done to ensure the SPFx solution can reference this solution as an external library so we only have a single reference for the code.
 
 ### [menu.ts](https://raw.githubusercontent.com/gunjandatta/sp-jsLinkMenu/master/src/menu.ts)
 
