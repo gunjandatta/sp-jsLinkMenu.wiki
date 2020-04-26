@@ -2,8 +2,6 @@
 
 This demo will give a step-by-step tutorial of creating a custom ribbon menu button. An upgrade guide has been created to show how to apply the customization to a modern list/library using [SPFx](https://github.com/gunjandatta/spfx-listMenu/wiki).
 
-![Demo List](https://github.com/gunjandatta/sp-jsLinkMenu/blob/master/images/demo-list.png)
-
 ![Demo List](https://github.com/gunjandatta/sp-jsLinkMenu/blob/master/images/demo-menu.png)
 
 ## Required Tools
